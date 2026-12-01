@@ -10,7 +10,7 @@ krs:
   text: 月次OKRレビューの連続達成（10〜12月）
   summary: 月次OKRレビューの連続達成（10〜12月）
   metrics:
-  - c: 0
+  - c: 2
     t: 3
     u: 回
   status: 順調
