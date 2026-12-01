@@ -16,7 +16,7 @@ krs:
     t: 0
     u: 件
     cmp: ≦
-  status: 順調
+  status: 注意
 - id: jimu-o1-kr2
   k: KR2
   text: 後援会の整理完了
