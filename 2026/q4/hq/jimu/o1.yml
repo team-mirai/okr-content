@@ -28,7 +28,7 @@ krs:
   text: 予実管理の監視の月次運転3回(9~11月）
   summary: 予実管理の監視を、月次で3回回す
   metrics:
-  - c: 1
+  - c: 2
     t: 3
     u: 回
   status: 順調
