@@ -10,7 +10,7 @@ krs:
     k: KR3-1
     text: 党内の意思決定プロセスを透明にする（広報本部O1）
     summary: 党内の意思決定プロセスを透明にする
-    status: 順調
+    status: 達成
   - id: mineshima-o3-kr3-2
     k: KR3-2
     text: ビジョンや考え方を発信する（広報本部O2）
@@ -25,4 +25,4 @@ krs:
     k: KR3-4
     text: メディアPJを立ち上げる（広報本部O4）
     summary: メディアPJを立ち上げる
-    status: 順調
+    status: 達成
