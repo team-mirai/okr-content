@@ -16,22 +16,24 @@ krs:
     t: 0
     u: 件
     cmp: ≦
-  status: 注意
+  status: 危険
 - id: jimu-o1-kr2
   k: KR2
   text: 後援会の整理完了
   summary: 後援会の整理を完了する
   goal_word: 完了
-  status: 順調
+  status: 達成
+  why: 後援会の解散と引き継ぎの手続きを、12/18までにすべて終えたため
 - id: jimu-o1-kr3
   k: KR3
   text: 予実管理の監視の月次運転3回(9~11月）
   summary: 予実管理の監視を、月次で3回回す
   metrics:
-  - c: 2
+  - c: 3
     t: 3
     u: 回
-  status: 順調
+  status: 達成
+  why: 9月・10月・11月の3か月分について、予算に対する実績を確かめ、党内に共有したため
 - id: jimu-o1-kr4
   k: KR4
   text: 調査研究広報滞在費の四半期公開の初回全議員室対応完了
@@ -47,13 +49,14 @@ krs:
   text: 契約整備・管理化完了
   summary: 契約を整備し、管理できる状態にする
   goal_word: 完了
-  status: 順調
+  status: 危険
 - id: jimu-o1-kr6
   k: KR6
   text: 政党のお金をまる見え政治資金にて月１更新
   summary: 政党のお金を、まる見え政治資金で毎月更新する
   metrics:
-  - c: 2
+  - c: 3
     t: 3
     u: 回
-  status: 順調
+  status: 達成
+  why: 10月・11月・12月に1回ずつ、まる見え政治資金の政党収支を更新したため
